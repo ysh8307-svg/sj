@@ -1,0 +1,350 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <ProjectGuid>{69EFABDB-0338-797A-28CA-55B48911A346}</ProjectGuid>
+    <Keyword>MFCProj</Keyword>
+    <RootNamespace>VisionSj</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>$(ProjectDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="App\Infra\Logger.h" />
+    <ClInclude Include="App\Screens\Io\IoPopupWnd.h" />
+    <ClInclude Include="Interfaces\Result\AppMessage.h" />
+    <ClInclude Include="App\Infra\LogCatalog.h" />
+    <ClInclude Include="App\Infra\AppPaths.h" />
+    <ClInclude Include="App\Screens\Camera\CameraScreen.h" />
+    <ClInclude Include="App\Screens\Common\BaseScreen.h" />
+    <ClInclude Include="App\Screens\Home\HomeScreen.h" />
+    <ClInclude Include="App\Screens\Initseq\InitSeqScreen.h" />
+    <ClInclude Include="App\Screens\Keypad\KeypadPopupWnd.h" />
+    <ClInclude Include="App\Screens\Recipe\RecipeScreen.h" />
+    <ClInclude Include="App\Screens\Servo\ServoScreen.h" />
+    <ClInclude Include="App\Screens\Servo\ServoLayout.h" />
+    <ClInclude Include="App\Screens\Settings\SettingsPopupWnd.h" />
+    <ClInclude Include="App\Services\Setting\SettingsManager.h" />
+    <ClInclude Include="App\Services\SystemState.h" />
+    <ClInclude Include="App\Services\InterlockManager.h" />
+    <ClInclude Include="App\Services\SequenceManager.h" />
+    <ClInclude Include="App\Services\AppController.h" />
+    <ClInclude Include="App\Services\Setting\SettingsStore.h" />
+    <ClInclude Include="App\Services\Servo\ServoAxesStore.h" />
+    <ClInclude Include="App\Services\Servo\ServoManager.h" />
+    <ClInclude Include="App\Services\UiTextManager.h" />
+    <ClInclude Include="App\Shell\ContentHostWnd.h" />
+    <ClInclude Include="App\Shell\Popups\PopupHost.h" />
+    <ClInclude Include="App\Shell\ScreenManager.h" />
+    <ClInclude Include="App\Shell\TopBarWnd.h" />
+    <ClInclude Include="App\Shell\StatusBarWnd.h" />
+    <ClInclude Include="App\Shell\AppMessageBoxWnd.h" />
+    <ClInclude Include="App\Shell\UiTextResolver.h" />
+    <ClInclude Include="App\Shell\Ui\UiContext.h" />
+    <ClInclude Include="App\Shell\Ui\UiApply.h" />
+    <ClInclude Include="App\View\ToggleButtonView.h" />
+    <ClInclude Include="App\View\ViewHost.h" />
+    <ClInclude Include="App\View\ViewTypes.h" />
+    <ClInclude Include="App\View\ViewTheme.h" />
+    <ClInclude Include="App\View\BaseView.h" />
+    <ClInclude Include="App\View\LabelView.h" />
+    <ClInclude Include="App\View\ButtonView.h" />
+    <ClInclude Include="App\View\TextButtonView.h" />
+    <ClInclude Include="App\View\EditView.h" />
+    <ClInclude Include="App\View\CardView.h" />
+    <ClInclude Include="App\View\GridView.h" />
+    <ClInclude Include="App\View\ListView.h" />
+    <ClInclude Include="App\View\ViewEvent.h" />
+    <ClInclude Include="App\View\EftPreviewView.h" />
+    <ClInclude Include="App\View\SignalCardView.h" />
+    <ClInclude Include="App\View\Form2ColView.h" />
+    <ClInclude Include="framework.h" />
+    <ClInclude Include="Interfaces\IAppServices.h" />
+    <ClInclude Include="Interfaces\IScreen.h" />
+    <ClInclude Include="Interfaces\StateSnapshot.h" />
+    <ClInclude Include="Interfaces\AppCommand.h" />
+    <ClInclude Include="Interfaces\LogTypes.h" />
+    <ClInclude Include="Interfaces\TextKeys.h" />
+    <ClInclude Include="MainFrm.h" />
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="Vision_Sj.h" />
+    <ClInclude Include="Vision_SjDoc.h" />
+    <ClInclude Include="Vision_SjView.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="App\Infra\Logger.cpp" />
+    <ClCompile Include="App\Infra\LogCatalog.cpp" />
+    <ClCompile Include="App\Infra\AppPaths.cpp" />
+    <ClCompile Include="App\Screens\Camera\CameraScreen.cpp" />
+    <ClCompile Include="App\Screens\Common\BaseScreen.cpp" />
+    <ClCompile Include="App\Screens\Home\HomeScreen.cpp" />
+    <ClCompile Include="App\Screens\Initseq\InitSeqScreen.cpp" />
+    <ClCompile Include="App\Screens\Io\IoPopupWnd.cpp" />
+    <ClCompile Include="App\Screens\Keypad\KeypadPopupWnd.cpp" />
+    <ClCompile Include="App\Screens\Recipe\RecipeScreen.cpp" />
+    <ClCompile Include="App\Screens\Servo\ServoScreen.cpp" />
+    <ClCompile Include="App\Screens\Settings\SettingsPopupWnd.cpp" />
+    <ClCompile Include="App\Services\AppController.cpp" />
+    <ClCompile Include="App\Services\Setting\SettingsStore.cpp" />
+    <ClCompile Include="App\Services\Servo\ServoAxesStore.cpp" />
+    <ClCompile Include="App\Services\Servo\ServoManager.cpp" />
+    <ClCompile Include="App\Services\Setting\SettingsManager.cpp" />
+    <ClCompile Include="App\Services\UiTextManager.cpp" />
+    <ClCompile Include="App\Shell\ContentHostWnd.cpp" />
+    <ClCompile Include="App\Shell\Popups\PopupHost.cpp" />
+    <ClCompile Include="App\Shell\ScreenManager.cpp" />
+    <ClCompile Include="App\Shell\TopBarWnd.cpp" />
+    <ClCompile Include="App\Shell\StatusBarWnd.cpp" />
+    <ClCompile Include="App\Shell\AppMessageBoxWnd.cpp" />
+    <ClCompile Include="App\Shell\UiTextResolver.cpp" />
+    <ClCompile Include="App\Shell\Ui\UiContext.cpp" />
+    <ClCompile Include="App\Shell\Ui\UiApply.cpp" />
+    <ClCompile Include="App\View\BaseView.cpp" />
+    <ClCompile Include="App\View\LabelView.cpp" />
+    <ClCompile Include="App\View\ButtonView.cpp" />
+    <ClCompile Include="App\View\TextButtonView.cpp" />
+    <ClCompile Include="App\View\EditView.cpp" />
+    <ClCompile Include="App\View\CardView.cpp" />
+    <ClCompile Include="App\View\GridView.cpp" />
+    <ClCompile Include="App\View\ListView.cpp" />
+    <ClCompile Include="App\View\EftPreviewView.cpp" />
+    <ClCompile Include="App\View\SignalCardView.cpp" />
+    <ClCompile Include="App\View\Form2ColView.cpp" />
+    <ClCompile Include="App\View\ToggleButtonView.cpp" />
+    <ClCompile Include="MainFrm.cpp" />
+    <ClCompile Include="pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Vision_Sj.cpp" />
+    <ClCompile Include="Vision_SjDoc.cpp" />
+    <ClCompile Include="Vision_SjView.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="VisionSj.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\alarm.png" />
+    <Image Include="res\clear.png" />
+    <Image Include="res\exit.png" />
+    <Image Include="res\history.png" />
+    <Image Include="res\home.png" />
+    <Image Include="res\icamera.png" />
+    <Image Include="res\info.png" />
+    <Image Include="res\init.png" />
+    <Image Include="res\load.png" />
+    <Image Include="res\lock.png" />
+    <Image Include="res\mainimg.png" />
+    <Image Include="res\menu.png" />
+    <Image Include="res\monitor1.png" />
+    <Image Include="res\monitor2.png" />
+    <Image Include="res\motor.png" />
+    <Image Include="res\pause.png" />
+    <Image Include="res\play.png" />
+    <Image Include="res\record.png" />
+    <Image Include="res\reset.png" />
+    <Image Include="res\save.png" />
+    <Image Include="res\search.png" />
+    <Image Include="res\setting.png" />
+    <Image Include="res\sj_app.ico" />
+    <Image Include="res\sj_logo.png" />
+    <Image Include="res\sj_logo2.png" />
+    <Image Include="res\sj_logo_64.bmp" />
+    <Image Include="res\start.png" />
+    <Image Include="res\stop.png" />
+    <Image Include="res\Toolbar.bmp" />
+    <Image Include="res\Toolbar256.bmp" />
+    <Image Include="res\unlock.png" />
+    <Image Include="res\user.png" />
+    <Image Include="res\userimages.bmp" />
+    <Image Include="res\Vision_Sj.ico" />
+    <Image Include="res\Vision_SjDoc.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\VisionSj.rc2" />
+    <None Include="VisionSj.aps" />
+    <None Include="Vision_Sj.slnx" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
